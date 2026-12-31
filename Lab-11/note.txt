@@ -1,0 +1,3 @@
+Same diabetes dataset from Lab 9 and 10.
+Split 80/20, random_state 42. Model saved in model.pkl.
+Metrics are in notebook output. Limitation: small dataset, result is estimate.
