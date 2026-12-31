@@ -1,0 +1,5 @@
+Dataset: Diabetes
+Source: https://www.kaggle.com/datasets/mathchi/diabetes-data-set
+Target: Outcome
+Features: Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age
+No model trained in this lab.
