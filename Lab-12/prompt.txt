@@ -1,0 +1,1 @@
+Make a Flask single page app for diabetes dataset. Load model.pkl with joblib. Input fields for all features, Predict button, show prediction, error on invalid input.

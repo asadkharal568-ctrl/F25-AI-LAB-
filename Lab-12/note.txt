@@ -1,0 +1,1 @@
+App loads model.pkl once. Form values go to model in same feature order. Prediction is estimate, not medical advice.
